@@ -1,4 +1,4 @@
-Fait par Etienne Rinckel, Yasir ngringe, Lina Benhamza, Babacar N’diyae
+Fait par Etienne Rinckel, Yasir ngringe, Lina Benhamza, Babacar N’diyae.
 
 	Jupiter Dragon
 
