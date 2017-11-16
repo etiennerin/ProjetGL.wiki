@@ -1,3 +1,5 @@
+![anaconda](https://upload.wikimedia.org/wikipedia/en/c/cd/Anaconda_Logo.png)
+
 Anaconda est une plateforme regroupant un ensemble d'utilitaires.
 
 Il contient entre autre python, l'IDE permettant de programmer dans le langage au nom associé.
