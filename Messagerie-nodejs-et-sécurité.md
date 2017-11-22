@@ -6,7 +6,7 @@ ce projet visant a réaliser un serveur de messagerie NODEJS Sécurisé.Ce proje
 
 [1.Installation NodeJS](https://github.com/etiennerin/ProjetGL/wiki/1.-Installation-NodeJS)
 
-2. Messagerie instantané (serveur NodeJS) Sans Sécurité
+[2. Messagerie instantané (serveur NodeJS) Sans Sécurité](https://github.com/etiennerin/ProjetGL/wiki/2.Messagerie-instantan%C3%A9-(serveur-NodeJS)-Sans-S%C3%A9curit%C3%A9)
 
 3. Ajout de la sécurité
 
