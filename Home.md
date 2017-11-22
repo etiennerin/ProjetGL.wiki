@@ -7,4 +7,6 @@ Fait par Etienne Rinckel, Yasir ngringe, Lina Benhamza, Babacar N’diyae.
 	Pour ce faire nous avons dû utiliser les outils anaconda, contenant python, jupiter et conda. Conda nous as servis pour l’installation des diverses services manquant à notre projet. python était l'interpréteur back end des formules tapées dans le jupyter notebook. Et jupyter notebook était le front end.
 
 	C’est sur cette partie que s’est concentré l’essentiel de notre travail nous étions chargé de rajouter une extension à jupiter qui s'exécutent au lancement de jupiter afin de pouvoir réaliser une action de drag n drop sur des formules tapées dans une cellule du notebook.
+Face a quelques difficultés nous avons été amené après un certains temps sans fonctionnement de modifier le projet lui même.
+Notre nouveau projet : réaliser une Messagerie instantané avec NodeJS.
 
