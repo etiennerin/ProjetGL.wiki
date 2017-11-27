@@ -1,7 +1,7 @@
 Jupyter notebook
 
 Il présente l'interface suivante:
-![My Unicorn](C:\Users\cylab\OneDrive\Images\interfaceJupiter.png)
+![My Unicorn](http://jhroy.ca/wp-content/uploads/2015/05/jupyter2.png)
 
 Dans cette interface il est possible d'exécuter du code python via les cellules présentes.
 
