@@ -11,6 +11,6 @@ ce projet visant a réaliser un serveur de messagerie NODEJS Sécurisé.Ce proje
 
 [3. Ajout de la sécurité](https://github.com/etiennerin/ProjetGL/wiki/3.-Ajout-de-la-s%C3%A9curit%C3%A9)
 
-4. Test
+[4. La sécurité en dehors de l'application de messagerie](https://github.com/etiennerin/ProjetGL/wiki/4.-La-s%C3%A9curit%C3%A9-en-dehors-de-l'application-de-messagerie)
 
 [5. Limite de sécurité](https://github.com/etiennerin/ProjetGL/wiki/5.-Limite-s%C3%A9curit%C3%A9)
