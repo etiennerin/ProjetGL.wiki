@@ -12,4 +12,4 @@ ce projet visant a réaliser un serveur de messagerie NODEJS Sécurisé.Ce proje
 
 4. Test
 
-5. Limite sécurité
+[5. Limite de sécurité](https://github.com/etiennerin/ProjetGL/wiki/5.-Limite-s%C3%A9curit%C3%A9)
