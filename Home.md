@@ -1,4 +1,4 @@
-Fait par Etienne Rinckel, Babacar Ndiayee, Yasir el gharnaji, Lina Benhamza.
+Fait par Etienne R, Babacar N, Yasir el g, Lina B.
 
 	Jupiter Dragon
 
